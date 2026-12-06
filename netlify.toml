@@ -1,0 +1,7 @@
+[build]
+  base = "astro-selvam"
+  command = "npm install"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"
