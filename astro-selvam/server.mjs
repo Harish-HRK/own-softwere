@@ -236,6 +236,10 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(port, "127.0.0.1", () => {
-  console.log(`Astro Selvam server listening at http://127.0.0.1:${port}/`);
-});
+export default server;
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  server.listen(port, "0.0.0.0", () => {
+    console.log(`Astro Selvam server listening at http://127.0.0.1:${port}/`);
+  });
+}
