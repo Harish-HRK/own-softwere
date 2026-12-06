@@ -1,0 +1,14 @@
+{
+  "name": "astro-selvam",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Astro Selvam — Bilingual (English & Tamil) Celestial Astrology Platform",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/astro-calc.test.mjs"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19"
+  }
+}
